@@ -1,0 +1,7 @@
+{
+  "name": "kumis",
+  "description": "Kumis дизайн-жүйесі: Figma-да мобильді банк макеттерін жинау ережелері, компоненттер каталогы, токендер",
+  "version": "1.0.0",
+  "author": { "name": "Sayat-2005" },
+  "keywords": ["figma", "design-system", "fintech", "banking"]
+}

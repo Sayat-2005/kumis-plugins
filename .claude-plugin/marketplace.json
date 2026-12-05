@@ -1,0 +1,12 @@
+{
+  "name": "kumis-plugins",
+  "description": "Мобильді банк дизайнына арналған плагиндерім",
+  "owner": { "name": "Sayat-2005" },
+  "plugins": [
+    {
+      "name": "kumis",
+      "source": "./plugins/kumis",
+      "description": "Kumis дизайн-жүйесі: Figma-да мобильді банк макеттерін жинау ережелері, компоненттер каталогы, токендер"
+    }
+  ]
+}
